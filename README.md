@@ -45,3 +45,5 @@ The model uses a far-field point-source approximation, constant water velocity a
 ## Licensing and attribution
 
 The embedded Open Sans Condensed fonts carry an Apache 2.0 notice; see [third-party notices](THIRD_PARTY_NOTICES.md). No separate project-wide software license has been specified. Public visibility does not grant a general reuse license for the application itself.
+
+The application is intended for hosting on GitHub Pages.
